@@ -35,7 +35,7 @@ Technical Customer Success professional transitioning into AI Ops and implementa
 
 ## Currently building
 
-- 🤖 **8-bot Claude Managed Agents system** | architecture phase, 0 of 8 built ([architecture repo](https://github.com/sartoriomi-ops/bots-master-showcase))
+- 🤖 **6-bot Claude Managed Agents system** | architecture phase, 0 of 6 built ([architecture repo](https://github.com/sartoriomi-ops/bots-master-showcase))
 - 📚 **[ElleMentys](https://github.com/sartoriomi-ops/ellementys-showcase)** | e-learning brand. Landing page in planning, domain secured. First guide draft complete.
 - 🌍 **[GuiaOlim](https://github.com/sartoriomi-ops/guiaolim-showcase)** | Israel resource hub for Latin American olim. Interactive guide in progress.
 
@@ -46,8 +46,8 @@ Technical Customer Success professional transitioning into AI Ops and implementa
 | | Project | Description |
 |---|---|---|
 | 🧪 | [ai-ops-case-studies](https://github.com/sartoriomi-ops/ai-ops-case-studies) | Production AI automation case studies with flow diagrams and results |
-| 🎨 | [slide-maker-showcase](https://github.com/sartoriomi-ops/slide-maker-showcase) | Multi-brand carousel generator. 7 palettes, 5 style variants, 4 slide types. |
-| 🤖 | [bots-master-showcase](https://github.com/sartoriomi-ops/bots-master-showcase) | 8-bot automation architecture (scoping phase) |
+| 🎨 | [slide-maker-showcase](https://github.com/sartoriomi-ops/slide-maker-showcase) | Multi-brand carousel generator. 3 brands, 7 palettes per brand, 5 style variants, 4 slide types. |
+| 🤖 | [bots-master-showcase](https://github.com/sartoriomi-ops/bots-master-showcase) | 6-bot automation architecture (scoping phase) |
 | 📚 | [ellementys-showcase](https://github.com/sartoriomi-ops/ellementys-showcase) | AI education brand with interactive HTML guides |
 | 🌍 | [guiaolim-showcase](https://github.com/sartoriomi-ops/guiaolim-showcase) | Olim resource hub in neutral Spanish |
 
