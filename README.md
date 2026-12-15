@@ -1,19 +1,19 @@
 ### 🌐 Portfolio: [michellesartorio.com](https://michellesartorio.com)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=AI+Implementation+%26+Customer+Success;Make.com+%2B+Claude+API+Automation+Builder;95%25+Retention+%C2%B7+200%2B+Accounts+Managed)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Customer+Success+Specialist;AI+Adoption+%26+Enablement;95%25+Retention+%C2%B7+200%2B+Accounts+Managed)
 
-**AI Implementation & Customer Success.** 
+**Customer Success Specialist | AI Adoption & Enablement**
 
 ---
 
 ## About me
 
-Technical Customer Success professional transitioning into AI Ops and implementation roles. I build small, useful tools that solve real problems, then automate everything around them.
+Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught in AI tools since early 2026: teaching beginners to start with AI and building no-code automations with Make.com, Claude, and Gemini.
 
 **Key numbers:**
 - 🔁 **95% retention rate** across 200+ monthly B2C SaaS accounts (3.5+ years)
-- 🤖 **8 production Make.com automations** running today.
-- 🌐 **Bilingual** content systems in English and Spanish
+- 🤖 **10+ no-code automations** built and running with Make.com, Claude API and Gemini API
+- 🌐 **Bilingual** in English and Spanish
 
 ---
 
@@ -35,9 +35,9 @@ Technical Customer Success professional transitioning into AI Ops and implementa
 
 ## Currently building
 
-- 🤖 **8-bot Claude Managed Agents system** | architecture phase, 0 of 8 built ([architecture repo](https://github.com/sartoriomi-ops/bots-master-showcase))
-- 📚 **[ElleMentys](https://github.com/sartoriomi-ops/ellementys-showcase)** | e-learning brand. Landing page in planning, domain secured. First guide draft complete.
-- 🌍 **[GuiaOlim](https://github.com/sartoriomi-ops/guiaolim-showcase)** | Israel resource hub for Latin American olim. Interactive guide in progress.
+- 🎓 **[The Builder's Apprentice](https://thebuildersapprentice.com)** | AI-for-beginners social media brand (launched December 2026) teaching people to start with AI
+- 📲 **Telegram personal assistant** | no-code assistant on Make.com, Claude API and Telegram with reminders and email alerts
+- 🧭 **AI assistant team** | AI assistants in Claude with scheduled routines for content, inbox and automation checks
 
 ---
 
@@ -45,11 +45,8 @@ Technical Customer Success professional transitioning into AI Ops and implementa
 
 | | Project | Description |
 |---|---|---|
-| 🧪 | [ai-ops-case-studies](https://github.com/sartoriomi-ops/ai-ops-case-studies) | Production AI automation case studies with flow diagrams and results |
-| 🎨 | [slide-maker-showcase](https://github.com/sartoriomi-ops/slide-maker-showcase) | Multi-brand carousel generator. 7 palettes, 5 style variants, 4 slide types. |
-| 🤖 | [bots-master-showcase](https://github.com/sartoriomi-ops/bots-master-showcase) | 8-bot automation architecture (scoping phase) |
-| 📚 | [ellementys-showcase](https://github.com/sartoriomi-ops/ellementys-showcase) | AI education brand with interactive HTML guides |
-| 🌍 | [guiaolim-showcase](https://github.com/sartoriomi-ops/guiaolim-showcase) | Olim resource hub in neutral Spanish |
+| 🧪 | [Case studies](https://michellesartorio.com/case-studies) | Choosing the right AI tool, and teaching AI to complete beginners |
+| 🎓 | [The Builder's Apprentice](https://thebuildersapprentice.com) | AI-for-beginners brand: website, short lessons and automated posting |
 
 
 ---
