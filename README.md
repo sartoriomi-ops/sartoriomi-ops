@@ -46,7 +46,6 @@ Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught 
 | | Project | Description |
 |---|---|---|
 | 🧪 | [ai-ops-case-studies](https://github.com/sartoriomi-ops/ai-ops-case-studies) | Production AI automation case studies with flow diagrams and results |
-| 🎨 | [slide-maker-showcase](https://github.com/sartoriomi-ops/slide-maker-showcase) | Multi-brand carousel generator. 7 palettes, 5 style variants, 4 slide types. |
 | 🎓 | [The Builder's Apprentice](https://thebuildersapprentice.com) | AI-for-beginners brand: website, short lessons and automated posting |
 
 
