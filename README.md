@@ -47,6 +47,7 @@ Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught 
 |---|---|---|
 | 🧪 | [Case studies](https://michellesartorio.com/case-studies) | Choosing the right AI tool, and teaching AI to complete beginners |
 | 🎓 | [The Builder's Apprentice](https://thebuildersapprentice.com) | AI-for-beginners brand: website, short lessons and automated posting |
+| 🌐 | [Portfolio site](https://github.com/sartoriomi-ops/michellesartorio-site-showcase) | Bilingual Next.js site, EN and ES, with case studies, MDX content and a strict CSP |
 
 
 ---
