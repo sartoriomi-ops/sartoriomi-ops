@@ -1,6 +1,6 @@
 ### 🌐 Portfolio: [michellesartorio.com](https://michellesartorio.com)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Customer+Success+Specialist;AI+Adoption+%26+Enablement;95%25+Retention+%C2%B7+200%2B+Accounts+Managed)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Customer+Success+Specialist;AI+Adoption+%26+Enablement;95%25+Retention+%C2%B7+200%2B+Account+Portfolio)
 
 **Customer Success Specialist | AI Adoption & Enablement**
 
@@ -11,7 +11,7 @@
 Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught in AI tools since early 2026: teaching beginners to start with AI and building no-code automations with Make.com, Claude, and Gemini.
 
 **Key numbers:**
-- 🔁 **95% retention rate** across 200+ monthly B2C SaaS accounts (3.5+ years)
+- 🔁 **95% retention rate** across a portfolio of 200+ B2C SaaS accounts, with new customers joining every month (3.5+ years)
 - 🤖 **10+ no-code automations** built and running with Make.com, Claude API and Gemini API
 - 🌐 **Bilingual** in English and Spanish
 
