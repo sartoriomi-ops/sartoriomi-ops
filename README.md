@@ -1,19 +1,20 @@
 ### 🌐 Portfolio: [michellesartorio.com](https://michellesartorio.com)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Customer+Success+Specialist;AI+Adoption+%26+Enablement;95%25+Retention+%C2%B7+200%2B+Account+Portfolio)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Customer+Success+%26+AI+Adoption;I+teach+AI+to+beginners;No-code+automations+and+AI+assistants)
 
-**Customer Success Specialist | AI Adoption & Enablement**
+**Customer Success and AI adoption. Based in Israel.**
 
 ---
 
 ## About me
 
-Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught in AI tools since early 2026: teaching beginners to start with AI and building no-code automations with Make.com, Claude, and Gemini.
+I teach beginners to start with AI on [The Builder's Apprentice](https://thebuildersapprentice.com), and I build no-code automations and AI assistants with Make.com, Claude and Gemini.
 
-**Key numbers:**
-- 🔁 **95% retention rate** across a portfolio of 200+ B2C SaaS accounts, with new customers joining every month (3.5+ years)
-- 🤖 **10+ no-code automations** built and running with Make.com, Claude API and Gemini API
-- 🌐 **Bilingual** in English and Spanish
+**Skills:**
+- 🔁 Retention, churn reduction and escalation handling
+- 🧭 Onboarding, journey mapping and health checks
+- 🎓 Teaching AI to complete beginners
+- 🌐 Spanish (native), English (professional), Hebrew (basic)
 
 ---
 
@@ -47,7 +48,7 @@ Customer Success Specialist with 3.5+ years of B2C SaaS experience. Self-taught 
 |---|---|---|
 | 🧪 | [Case studies](https://michellesartorio.com/case-studies) | Choosing the right AI tool, and teaching AI to complete beginners |
 | 🎓 | [The Builder's Apprentice](https://thebuildersapprentice.com) | AI-for-beginners brand: website, short lessons and automated posting |
-| 🌐 | [Portfolio site](https://github.com/sartoriomi-ops/michellesartorio-site-showcase) | Bilingual Next.js site, EN and ES, with case studies, MDX content and a strict CSP |
+| 🌐 | [Portfolio site](https://github.com/sartoriomi-ops/michellesartorio-site-showcase) | Next.js site with case studies, MDX content and a strict CSP |
 
 
 ---
