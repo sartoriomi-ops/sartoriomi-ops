@@ -63,4 +63,3 @@ I teach beginners to start with AI on [The Builder's Apprentice](https://thebuil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-michelle--sartorio-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/michelle-sartorio)
 [![Portfolio](https://img.shields.io/badge/Portfolio-michellesartorio.com-58A6FF?style=flat-square&logo=googlechrome&logoColor=white)](https://michellesartorio.com)
-[![Email](https://img.shields.io/badge/Email-hello%40michellesartorio.com-58A6FF?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@michellesartorio.com)
