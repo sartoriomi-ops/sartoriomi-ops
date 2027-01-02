@@ -8,7 +8,7 @@
 
 ## About me
 
-I teach beginners to start with AI on [The Builder's Apprentice](https://thebuildersapprentice.com), and I build no-code automations and AI assistants with Make.com, Claude and Gemini.
+I've spent a year really building with AI, I'm still learning, and I share what I figure out in plain English on [The Builder's Apprentice](https://thebuildersapprentice.com). I also build no-code automations and AI assistants with Make.com, Claude and Gemini.
 
 **Skills:**
 - 🔁 Retention, churn reduction and escalation handling
